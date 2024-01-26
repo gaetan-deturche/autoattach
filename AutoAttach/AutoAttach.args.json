@@ -1,0 +1,36 @@
+{
+  "FileVersion": 3,
+  "Id": "51fa56b6-70c1-4aca-b4e2-3b1c9c5107ef",
+  "PerConfigItems": [
+    {
+      "Config": "Any CPU|Debug",
+      "Id": "e5f3dfb9-ffde-4600-9895-eeb1eecd3f4e",
+      "Items": []
+    },
+    {
+      "Config": "arm64|Debug",
+      "Id": "a5d5c798-7c9a-495b-99dd-13b77bed87e1",
+      "Items": []
+    },
+    {
+      "Config": "x86|Debug",
+      "Id": "4f3a6481-e6a5-4731-972d-de9e2c999b82",
+      "Items": []
+    },
+    {
+      "Config": "Any CPU|Release",
+      "Id": "e7742601-f33d-4b0d-b9b8-e48a5c2ce129",
+      "Items": []
+    },
+    {
+      "Config": "arm64|Release",
+      "Id": "1baf299f-a24f-41d3-bbad-15658a66f6af",
+      "Items": []
+    },
+    {
+      "Config": "x86|Release",
+      "Id": "80eb2d0a-df73-41f3-a0c5-85c53a45c623",
+      "Items": []
+    }
+  ]
+}

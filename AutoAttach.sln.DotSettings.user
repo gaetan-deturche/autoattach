@@ -1,0 +1,14 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/AssemblyExplorer/XmlDocument/@EntryValue">&lt;AssemblyExplorer&gt;&#xD;
+  &lt;Assembly Path="C:\Windows\Microsoft.NET\assembly\GAC_MSIL\PresentationFramework\v4.0_4.0.0.0__31bf3856ad364e35\PresentationFramework.dll" /&gt;&#xD;
+  &lt;Assembly Path="C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Core.dll" /&gt;&#xD;
+  &lt;Assembly Path="C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Management.dll" /&gt;&#xD;
+  &lt;Assembly Path="C:\Windows\Microsoft.NET\assembly\GAC_MSIL\System\v4.0_4.0.0.0__b77a5c561934e089\System.dll" /&gt;&#xD;
+  &lt;Assembly Path="C:\Users\Gaetan Deturche\.nuget\packages\microsoft.visualstudio.interop\17.0.32112.339\lib\net472\Microsoft.VisualStudio.Interop.dll" /&gt;&#xD;
+  &lt;Assembly Path="C:\Users\Gaetan Deturche\.nuget\packages\microsoft.visualstudio.shell.15.0\17.0.32112.339\lib\net472\Microsoft.VisualStudio.Shell.15.0.dll" /&gt;&#xD;
+&lt;/AssemblyExplorer&gt;</s:String>
+	<s:Boolean x:Key="/Default/RunConfigs/Config/=F9C74196BBA6774CB43FB89AE8AF5B46/@KeyIndexDefined">True</s:Boolean>
+	<s:String x:Key="/Default/RunConfigs/Config/=F9C74196BBA6774CB43FB89AE8AF5B46/Type/@EntryValue">project</s:String>
+	<s:String x:Key="/Default/RunConfigs/Config/=F9C74196BBA6774CB43FB89AE8AF5B46/Name/@EntryValue">AutoAttach</s:String>
+	<s:String x:Key="/Default/RunConfigs/Config/=F9C74196BBA6774CB43FB89AE8AF5B46/ProjectGuid/@EntryValue">B656FA51C170CA4AB4E23B1C9C5107EF</s:String>
+	<s:String x:Key="/Default/RunConfigs/Active/@EntryValue">F9C74196BBA6774CB43FB89AE8AF5B46</s:String></wpf:ResourceDictionary>
