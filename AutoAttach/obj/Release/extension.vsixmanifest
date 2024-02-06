@@ -1,6 +1,6 @@
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011">
   <Metadata>
-    <Identity Id="AutoAttach.585a882f-a25f-4fd4-9bd7-9c70b9b20ece" Version="1.1" Language="en-US" Publisher="Company" />
+    <Identity Id="AutoAttach.585a882f-a25f-4fd4-9bd7-9c70b9b20ece" Version="1.2" Language="en-US" Publisher="Company" />
     <DisplayName>AutoAttach</DisplayName>
     <Description>Empty VSIX Project.</Description>
   </Metadata>

@@ -13612,11 +13612,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Gaetan Deturche\\source\\repos\\AutoAttach\\AutoAttach\\AutoAttach.csproj",
+      "projectUniqueName": "C:\\Users\\Gaetan Deturche\\Downloads\\AutoAttach\\autoattach\\AutoAttach\\AutoAttach.csproj",
       "projectName": "AutoAttach",
-      "projectPath": "C:\\Users\\Gaetan Deturche\\source\\repos\\AutoAttach\\AutoAttach\\AutoAttach.csproj",
+      "projectPath": "C:\\Users\\Gaetan Deturche\\Downloads\\AutoAttach\\autoattach\\AutoAttach\\AutoAttach.csproj",
       "packagesPath": "C:\\Users\\Gaetan Deturche\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Gaetan Deturche\\source\\repos\\AutoAttach\\AutoAttach\\obj\\",
+      "outputPath": "C:\\Users\\Gaetan Deturche\\Downloads\\AutoAttach\\autoattach\\AutoAttach\\obj\\",
       "projectStyle": "PackageReference",
       "skipContentFileWrite": true,
       "configFilePaths": [

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "nQFzlrzhTYu7uJQcGBL/rHeNAnJWU63PvU+tzNtQaU9T4ZTXyDaTu/LNN/qpmlzpqgewzEmH/+NFnwUjF/V+Dg==",
+  "dgSpecHash": "JvWO6SfwL7WO/PPw4s/4gH5+prGgMoKGclxASanYQDK3JW4tmhEBoklBPZ2bHAjE3aCogJjZj+7h19IRmuB9cA==",
   "success": true,
-  "projectFilePath": "C:\\Users\\Gaetan Deturche\\source\\repos\\AutoAttach\\AutoAttach\\AutoAttach.csproj",
+  "projectFilePath": "C:\\Users\\Gaetan Deturche\\Downloads\\AutoAttach\\autoattach\\AutoAttach\\AutoAttach.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Gaetan Deturche\\.nuget\\packages\\envdte\\17.0.32112.339\\envdte.17.0.32112.339.nupkg.sha512",
     "C:\\Users\\Gaetan Deturche\\.nuget\\packages\\envdte100\\17.0.32112.339\\envdte100.17.0.32112.339.nupkg.sha512",
